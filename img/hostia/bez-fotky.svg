@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173b39"/>
+      <stop offset="1" stop-color="#061415"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="400" cy="150" r="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fde7b3" stop-opacity=".5"/>
+      <stop offset=".3" stop-color="#fde7b3" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#fde7b3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde7b3" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#fde7b3" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="figure" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a6b65"/>
+      <stop offset="1" stop-color="#14312f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <g fill="#fde7b3">
+    <circle cx="96" cy="118" r="2.6" opacity=".9"/><circle cx="212" cy="62" r="1.8" opacity=".7"/>
+    <circle cx="668" cy="96" r="2.4" opacity=".85"/><circle cx="730" cy="236" r="1.8" opacity=".6"/>
+    <circle cx="64" cy="330" r="1.8" opacity=".6"/><circle cx="596" cy="300" r="1.6" opacity=".5"/>
+    <circle cx="176" cy="250" r="1.4" opacity=".5"/><circle cx="742" cy="452" r="1.6" opacity=".45"/>
+  </g>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <polygon points="388,150 412,150 600,1000 200,1000" fill="url(#beam)"/>
+  <!-- postava bez tváre: hlava a plecia -->
+  <circle cx="400" cy="485" r="122" fill="url(#figure)"/>
+  <path d="M120 1000 C120 800 250 672 400 672 C550 672 680 800 680 1000 Z" fill="url(#figure)"/>
+  <path d="M296 420 A122 122 0 0 1 504 420" fill="none" stroke="#fde7b3" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+  <path d="M236 742 C282 700 338 676 400 676 C462 676 518 700 564 742" fill="none" stroke="#fde7b3" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
+  <!-- hviezda z plagátu -->
+  <path fill="#fde7b3" transform="translate(400 150) scale(2.3) translate(-50 -50)" d="M50.0 2.0 L51.9 45.4 L62.0 38.0 L54.6 48.1 L84.0 50.0 L54.6 51.9 L62.0 62.0 L51.9 54.6 L50.0 98.0 L48.1 54.6 L38.0 62.0 L45.4 51.9 L16.0 50.0 L45.4 48.1 L38.0 38.0 L48.1 45.4Z"/>
+</svg>

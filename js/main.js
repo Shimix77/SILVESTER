@@ -94,7 +94,29 @@
     timer = setInterval(tick, 15000);
   }
 
-  /* ---------- Program: prepínanie dní (použije sa, keď bude program zverejnený) ---------- */
+  /* ---------- Vyskakovacie okno: zoznam náhradníkov ---------- */
+  var waitlist = $('#nahradnici');
+
+  if (waitlist && typeof waitlist.showModal === 'function') {
+    $$('.js-waitlist').forEach(function (button) {
+      button.addEventListener('click', function (e) {
+        e.preventDefault();                      // bez JavaScriptu tlačidlo rovno otvorí e-mail
+        setMenu(false);
+        waitlist.showModal();
+      });
+    });
+    $$('[data-close]', waitlist).forEach(function (button) {
+      button.addEventListener('click', function () { waitlist.close(); });
+    });
+    waitlist.addEventListener('click', function (e) {          // klik mimo okna zatvára
+      if (e.target !== waitlist) return;
+      var r = waitlist.getBoundingClientRect();
+      var inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+      if (!inside) waitlist.close();
+    });
+  }
+
+  /* ---------- Program: prepínanie dní ---------- */
   $$('[data-tabs]').forEach(function (root) {
     var tabs = $$('[role="tab"]', root);
 
@@ -108,6 +130,13 @@
       });
       if (focus) tab.focus();
     }
+
+    // počas púte otvoríme rovno dnešný deň
+    var now = new Date();
+    var today = now.getFullYear() + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+    tabs.forEach(function (tab) {
+      if (tab.dataset.date === today) select(tab, false);
+    });
 
     tabs.forEach(function (tab, i) {
       tab.addEventListener('click', function () { select(tab, false); });

@@ -18,14 +18,16 @@ Render ju nasadí sám (Auto-Deploy: On Commit, Publish Directory: `.`).
 
 ## Najčastejšie úpravy
 
-**Hostia** – v `index.html` nájdi `KEĎ BUDÚ HOSTIA ZNÁMI`. Zmaž blok „Čoskoro zverejníme“ nad komentárom,
-odkomentuj zoznam `<ul class="guests">` a doplň mená. Fotky daj do `img/hostia/` (štvorec, cca 800 × 800 px).
+**Hostia** – zoznam `<ul class="guests">` v sekcii `id="hostia"`. Fotky sú v `img/hostia/` vo formáte 4 : 5 (800 × 1000 px),
+všetky s rovnakým výrezom na tvár. Hosť bez fotky má obrázok `img/hostia/bez-fotky.svg`.
 
-**Program** – nájdi `KEĎ BUDE PROGRAM ZNÁMY`. Zmaž zoznam štyroch dní a vetu „Podrobný program čoskoro zverejníme“,
-odkomentuj blok `<div class="schedule" data-tabs>` a prepíš časy. Časy v predlohe sú z minulého roka.
+**Program** – blok `<div class="schedule" data-tabs>` v sekcii `id="program"`. Každý deň má záložku (`button`) a zoznam bodov.
+Bod bez času má namiesto `<time>` prázdny `<span class="timeline__notime">`. Počas púte sa sama otvorí záložka dnešného dňa
+(podľa atribútu `data-date`).
 
-**Registračný formulár** – odkaz `https://forms.gle/…` je v `index.html` na 4 miestach (hlavička, pás pod plagátom,
-téma, prihlasovanie). Pri zmene nahraď všetky.
+**Prihlasovanie je ukončené** – tlačidlá s triedou `js-waitlist` (hlavička, pás pod plagátom, téma, prihlasovanie) otvárajú
+vyskakovacie okno `<dialog id="nahradnici">` s pokynmi pre náhradníkov. Ak sa prihlasovanie znovu otvorí, vráť na tieto štyri
+miesta odkaz na formulár (vzor je v komentári v sekcii `id="prihlasovanie"`) a zmaž oznam `<p class="notice">`.
 
 **Termíny a ceny** – sekcia `id="prihlasovanie"` a otázky v sekcii `id="otazky"`.
 

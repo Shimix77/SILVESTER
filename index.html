@@ -83,7 +83,7 @@
       </ul>
     </nav>
 
-    <a class="btn btn--gold header-cta" href="https://forms.gle/EnkXvKc5pfvgbuxCA" target="_blank" rel="noopener noreferrer">Prihlás sa</a>
+    <a class="btn btn--gold header-cta js-waitlist" href="mailto:pute@domcek.org?subject=Silvester%202026%20%E2%80%93%20n%C3%A1hradn%C3%ADk&amp;body=Meno%3A%20%0D%0AVek%3A%20%0D%0ATelef%C3%B3n%3A%20">Náhradníci</a>
 
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Otvoriť menu">
       <span></span><span></span><span></span>
@@ -120,7 +120,7 @@
         </p>
 
         <div class="countdown" id="countdown" hidden
-             data-start="2026-12-29T00:00:00+01:00" data-end="2027-01-01T12:00:00+01:00">
+             data-start="2026-12-29T14:00:00+01:00" data-end="2027-01-01T11:00:00+01:00">
           <p class="countdown__label">Do začiatku</p>
           <ul class="countdown__units">
             <li><b data-unit="days">0</b> <span data-label="days">dní</span></li>
@@ -129,7 +129,10 @@
           </ul>
         </div>
 
-        <a class="btn btn--gold btn--big" href="https://forms.gle/EnkXvKc5pfvgbuxCA" target="_blank" rel="noopener noreferrer">Prihlás sa</a>
+        <div class="when__cta">
+          <a class="btn btn--gold btn--big js-waitlist" href="mailto:pute@domcek.org?subject=Silvester%202026%20%E2%80%93%20n%C3%A1hradn%C3%ADk&amp;body=Meno%3A%20%0D%0AVek%3A%20%0D%0ATelef%C3%B3n%3A%20">Zoznam náhradníkov</a>
+          <p class="when__status">Prihlasovanie je nateraz ukončené.</p>
+        </div>
       </div>
     </section>
 
@@ -154,7 +157,7 @@
 
           <p>Nech už prechádzaš čímkoľvek, tento čas môžeš prežiť vo vedomí, že nikdy nie si sám! Tak neváhaj a príď aj Ty na Silvester do Vysokej nad Uhom od 29. decembra 2026 do 1. januára 2027.</p>
 
-          <a class="btn btn--night" href="https://forms.gle/EnkXvKc5pfvgbuxCA" target="_blank" rel="noopener noreferrer">Prihlás sa</a>
+          <a class="btn btn--night js-waitlist" href="mailto:pute@domcek.org?subject=Silvester%202026%20%E2%80%93%20n%C3%A1hradn%C3%ADk&amp;body=Meno%3A%20%0D%0AVek%3A%20%0D%0ATelef%C3%B3n%3A%20">Zoznam náhradníkov</a>
         </div>
 
         <figure class="tema__photo">
@@ -173,28 +176,39 @@
       <div class="wrap">
         <h2 class="h2">Hostia</h2>
 
-        <div class="soon">
-          <p class="soon__title">Čoskoro zverejníme</p>
-          <p class="soon__text">Hostí tohto ročníka pridáme sem a oznámime ich aj na <a href="https://www.instagram.com/ankin_domcek" target="_blank" rel="noopener noreferrer">Instagrame</a> a <a href="https://www.facebook.com/domankykolesarovej/" target="_blank" rel="noopener noreferrer">Facebooku</a>.</p>
-        </div>
-
-        <!--
-          KEĎ BUDÚ HOSTIA ZNÁMI: zmaž blok <div class="soon">…</div> vyššie a odkomentuj tento zoznam.
-          Fotky ulož do img/hostia/ (štvorec, ideálne 800 × 800 px).
-
         <ul class="guests">
           <li class="guest">
-            <img src="img/hostia/meno-priezvisko.jpg" alt="o. Meno Priezvisko" width="800" height="800" loading="lazy" decoding="async">
-            <h3>o. Meno Priezvisko</h3>
-            <p>Jedna veta o hosťovi.</p>
+            <picture>
+              <source type="image/webp" srcset="img/hostia/martin-kocian.webp">
+              <img src="img/hostia/martin-kocian.jpg" alt="Martin Kocian" width="800" height="1000" loading="lazy" decoding="async">
+            </picture>
+            <div class="guest__text">
+              <p class="guest__role">Hlavný hosť</p>
+              <h3>Martin Kocian</h3>
+              <p>Koordinátor Arcidiecézneho centra pre mládež Vinica v Bratislave-Rači a laický zástupca v Komisii pre mládež Bratislavskej arcidiecézy. Študuje teológiu, rád cestuje, fotí a bicykluje.</p>
+            </div>
           </li>
           <li class="guest">
-            <img src="img/hostia/meno-priezvisko-2.jpg" alt="Meno Priezvisko" width="800" height="800" loading="lazy" decoding="async">
-            <h3>Meno Priezvisko</h3>
-            <p>Jedna veta o hosťovi.</p>
+            <picture>
+              <source type="image/webp" srcset="img/hostia/peter-fogas.webp">
+              <img src="img/hostia/peter-fogas.jpg" alt="Peter Fogaš" width="800" height="1000" loading="lazy" decoding="async">
+            </picture>
+            <div class="guest__text">
+              <p class="guest__role">Hlavný hosť</p>
+              <h3>Peter Fogaš</h3>
+              <p>Kňaz Košickej arcidiecézy s doktorátom zo spirituálnej teológie z Pápežskej univerzity Gregoriana v Ríme, autor kníh Objímanie kríža naopak a Plot k Rómom. Spravuje Farnosť Božieho milosrdenstva v Snine.</p>
+            </div>
+          </li>
+          <li class="guest">
+            <!-- hosť bez fotky: keď fotka bude, nahraď tento obrázok rovnakým blokom <picture> ako pri ostatných -->
+            <img src="img/hostia/bez-fotky.svg" alt="" width="800" height="1000" loading="lazy" decoding="async">
+            <div class="guest__text">
+              <p class="guest__role">Kňaz na sväté omše</p>
+              <h3>Oto Dokoupil</h3>
+              <p>Rodák zo Sliača, kňaz Banskobystrickej diecézy vysvätený v roku 2024. Pôsobí ako farský vikár v Prievidzi.</p>
+            </div>
           </li>
         </ul>
-        -->
       </div>
     </section>
 
@@ -203,39 +217,13 @@
       <div class="wrap">
         <h2 class="h2">Program</h2>
 
-        <ol class="days">
-          <li>
-            <span class="days__name">Utorok</span>
-            <span class="days__date">29. decembra</span>
-          </li>
-          <li>
-            <span class="days__name">Streda</span>
-            <span class="days__date">30. decembra</span>
-          </li>
-          <li class="days__eve">
-            <span class="days__name">Štvrtok</span>
-            <span class="days__date">31. decembra</span>
-            <span class="days__tag">Silvester</span>
-          </li>
-          <li>
-            <span class="days__name">Piatok</span>
-            <span class="days__date">1. januára</span>
-            <span class="days__tag">Nový rok</span>
-          </li>
-        </ol>
-
-        <p class="note">Podrobný program čoskoro zverejníme.</p>
-
-        <!--
-          KEĎ BUDE PROGRAM ZNÁMY: zmaž <ol class="days">…</ol> aj <p class="note">…</p> vyššie
-          a odkomentuj blok nižšie. Časy a body sú VLAŇAJŠIE – slúžia len ako predloha, prepíš ich.
-
+        <!-- Program: každý deň má záložku (button) a k nej zoznam (div.schedule__panel). Bod bez času má namiesto <time> prázdny <span class="timeline__notime">. -->
         <div class="schedule" data-tabs>
           <div class="schedule__tabs" role="tablist" aria-label="Dni programu">
-            <button type="button" role="tab" id="tab-1" aria-controls="den-1" aria-selected="true">Utorok 29. 12.</button>
-            <button type="button" role="tab" id="tab-2" aria-controls="den-2" aria-selected="false" tabindex="-1">Streda 30. 12.</button>
-            <button type="button" role="tab" id="tab-3" aria-controls="den-3" aria-selected="false" tabindex="-1">Štvrtok 31. 12.</button>
-            <button type="button" role="tab" id="tab-4" aria-controls="den-4" aria-selected="false" tabindex="-1">Piatok 1. 1.</button>
+            <button type="button" role="tab" id="tab-1" aria-controls="den-1" data-date="2026-12-29" aria-selected="true">Utorok 29. 12.</button>
+            <button type="button" role="tab" id="tab-2" aria-controls="den-2" data-date="2026-12-30" aria-selected="false" tabindex="-1">Streda 30. 12.</button>
+            <button type="button" role="tab" id="tab-3" aria-controls="den-3" data-date="2026-12-31" aria-selected="false" tabindex="-1">Štvrtok 31. 12.</button>
+            <button type="button" role="tab" id="tab-4" aria-controls="den-4" data-date="2027-01-01" aria-selected="false" tabindex="-1">Piatok 1. 1.</button>
           </div>
 
           <div class="schedule__panel" role="tabpanel" id="den-1" aria-labelledby="tab-1" tabindex="0">
@@ -243,21 +231,24 @@
               <li><time>14:00</time><span>Registrácia</span></li>
               <li><time>16:30</time><span>Svätá omša</span></li>
               <li><time>17:30</time><span>Otvorenie púte</span></li>
-              <li><time>18:30</time><span>Večera a skupinky</span></li>
+              <li><time>18:30</time><span>Večera a čas v skupinách</span></li>
               <li><time>20:30</time><span>Večerný program</span></li>
+              <li><span class="timeline__notime" aria-hidden="true"></span><span>Večerná modlitba</span></li>
             </ol>
           </div>
 
           <div class="schedule__panel" role="tabpanel" id="den-2" aria-labelledby="tab-2" tabindex="0" hidden>
             <ol class="timeline">
-              <li><time>07:45</time><span>Ranná modlitba</span></li>
-              <li><time>08:15</time><span>Raňajky</span></li>
-              <li><time>09:15</time><span>Prednáška</span></li>
+              <li><time>7:00</time><span>Budíček</span></li>
+              <li><time>7:45</time><span>Ranná modlitba</span></li>
+              <li><time>8:15</time><span>Raňajky</span></li>
+              <li><time>9:15</time><span>Prednáška</span></li>
               <li><time>10:45</time><span>Skupinky</span></li>
               <li><time>11:45</time><span>Dialóg s hosťom</span></li>
               <li><time>12:30</time><span>Obed</span></li>
+              <li><span class="timeline__notime" aria-hidden="true"></span><span>Siesta</span></li>
               <li><time>14:30</time><span>Poobedie s Ankou</span></li>
-              <li><time>17:00</time><span>Sv. liturgia</span></li>
+              <li><time>17:00</time><span>Svätá omša</span></li>
               <li><time>18:30</time><span>Večera</span></li>
               <li><time>20:00</time><span>Betlehem</span></li>
               <li><time>23:00</time><span>Večierka</span></li>
@@ -266,31 +257,33 @@
 
           <div class="schedule__panel" role="tabpanel" id="den-3" aria-labelledby="tab-3" tabindex="0" hidden>
             <ol class="timeline">
-              <li><time>07:45</time><span>Ranná modlitba</span></li>
-              <li><time>08:15</time><span>Raňajky</span></li>
-              <li><time>09:15</time><span>Prednáška</span></li>
+              <li><time>7:00</time><span>Budíček</span></li>
+              <li><time>7:45</time><span>Ranná modlitba</span></li>
+              <li><time>8:15</time><span>Raňajky</span></li>
+              <li><time>9:15</time><span>Prednáška</span></li>
               <li><time>10:45</time><span>Skupinky</span></li>
               <li><time>11:45</time><span>Dialóg s hosťom</span></li>
               <li><time>12:30</time><span>Obed</span></li>
+              <li><span class="timeline__notime" aria-hidden="true"></span><span>Siesta</span></li>
               <li><time>14:00</time><span>Impulz k prípravám</span></li>
               <li><time>14:15</time><span>Prípravy na silvestrovský večer</span></li>
               <li><time>18:30</time><span>Slávnostná svätá omša</span></li>
               <li><time>20:00</time><span>Slávnostná večera</span></li>
               <li><time>21:30</time><span>Písanie listov vďačnosti</span></li>
               <li><time>23:30</time><span>Spoločná adorácia</span></li>
-              <li><time>00:30</time><span>Diskotéka</span></li>
+              <li><time>0:30</time><span>Diskotéka</span></li>
             </ol>
           </div>
 
           <div class="schedule__panel" role="tabpanel" id="den-4" aria-labelledby="tab-4" tabindex="0" hidden>
             <ol class="timeline">
-              <li><time>08:00</time><span>Raňajky a spätná väzba</span></li>
-              <li><time>09:00</time><span>Svätá omša</span></li>
-              <li><time>10:45</time><span>Záver púte</span></li>
+              <li><span class="timeline__notime" aria-hidden="true"></span><span>Budíček pre posledných spachtošov</span></li>
+              <li><time>8:00</time><span>Raňajky a spätná väzba</span></li>
+              <li><time>9:15</time><span>Svätá omša</span></li>
+              <li><time>11:00</time><span>Záver púte</span></li>
             </ol>
           </div>
         </div>
-        -->
       </div>
     </section>
 
@@ -299,6 +292,8 @@
       <div class="wrap">
         <div class="signup__body">
           <h2 class="h2 h2--light">Prihlasovanie</h2>
+
+          <p class="notice"><strong>Prihlasovanie je nateraz ukončené.</strong> Kapacita je naplnená. Ak máš záujem, napíš nám na <a href="mailto:pute@domcek.org">pute@domcek.org</a> a pridáme ťa na zoznam náhradníkov.</p>
 
           <ul class="prices">
             <li class="price">
@@ -325,8 +320,9 @@
           </dl>
           <p class="signup__small">Ak sa kapacita naplní skôr, prihlasovanie ukončíme skôr.</p>
 
-          <a class="btn btn--gold btn--big" href="https://forms.gle/EnkXvKc5pfvgbuxCA" target="_blank" rel="noopener noreferrer">Prihlás sa</a>
-          <p class="signup__small">Formulár Google sa otvorí v novom okne.</p>
+          <!-- Keď sa prihlasovanie znovu otvorí: vráť sem (aj na ďalšie 3 miesta s triedou js-waitlist) odkaz na formulár:
+               <a class="btn btn--gold btn--big" href="https://forms.gle/EnkXvKc5pfvgbuxCA" target="_blank" rel="noopener noreferrer">Prihlás sa</a> -->
+          <a class="btn btn--gold btn--big js-waitlist" href="mailto:pute@domcek.org?subject=Silvester%202026%20%E2%80%93%20n%C3%A1hradn%C3%ADk&amp;body=Meno%3A%20%0D%0AVek%3A%20%0D%0ATelef%C3%B3n%3A%20">Zoznam náhradníkov</a>
         </div>
       </div>
     </section>
@@ -575,6 +571,22 @@
     </section>
 
   </main>
+
+  <!-- ========== Vyskakovacie okno: zoznam náhradníkov ========== -->
+  <dialog class="modal" id="nahradnici" aria-labelledby="nahradnici-title">
+    <button class="modal__close" type="button" aria-label="Zavrieť okno" data-close>×</button>
+    <h2 class="modal__title" id="nahradnici-title">Prihlasovanie je nateraz ukončené</h2>
+    <p>Kapacita Silvestra 2026 je naplnená. Ak máš záujem prísť, zapíšeme ťa na zoznam náhradníkov.</p>
+    <ol class="modal__steps">
+      <li>Napíš nám e-mail na <a href="mailto:pute@domcek.org">pute@domcek.org</a>.</li>
+      <li>Uveď svoje meno, vek a telefónne číslo.</li>
+      <li>Pridáme ťa na zoznam náhradníkov a ozveme sa ti, ak sa uvoľní miesto.</li>
+    </ol>
+    <div class="modal__actions">
+      <a class="btn btn--night" href="mailto:pute@domcek.org?subject=Silvester%202026%20%E2%80%93%20n%C3%A1hradn%C3%ADk&amp;body=Meno%3A%20%0D%0AVek%3A%20%0D%0ATelef%C3%B3n%3A%20">Napísať e-mail</a>
+      <button class="btn btn--line" type="button" data-close>Zavrieť</button>
+    </div>
+  </dialog>
 
   <!-- ========== Kontakt a pätička ========== -->
   <footer class="site-footer" id="kontakt">
